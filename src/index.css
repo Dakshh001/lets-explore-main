@@ -1,0 +1,173 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌙 BASE THEME */
+
+@layer base {
+    html,
+    body {
+        @apply min-h-screen text-white;
+        background: linear-gradient(135deg, #0f0f12, #18181b);
+        font-family: 'Inter', sans-serif;
+    }
+}
+
+
+/* 🧊 GLASS UI */
+
+.glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+}
+
+
+/* 📦 CARD */
+
+.card {
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 16px;
+    padding: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    background: rgba(255, 255, 255, 0.06);
+}
+
+
+/* 🔥 YELLOW ACCENT (LIMITED USE) */
+
+.accent-yellow {
+    color: #facc15;
+}
+
+.bg-accent {
+    background: #facc15;
+    color: black;
+}
+
+
+/* ✨ SUBTLE GLOW */
+
+.glow-yellow {
+    box-shadow: 0 0 10px rgba(250, 204, 21, 0.4);
+}
+
+
+/* 🎯 TABS (NEW POP-OUT STYLE) */
+
+.tab-active {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 6px 18px;
+    border-radius: 999px;
+    color: white;
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.tab-inactive {
+    background: transparent;
+    padding: 6px 18px;
+    border-radius: 999px;
+    color: #888;
+    transition: all 0.25s ease;
+}
+
+.tab-inactive:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+}
+
+
+/* 🔘 BUTTONS */
+
+.btn-primary {
+    background: #facc15;
+    color: black;
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-weight: 500;
+    transition: 0.2s;
+    box-shadow: 0 0 10px rgba(250, 204, 21, 0.4);
+}
+
+.btn-primary:hover {
+    background: #fde047;
+    box-shadow: 0 0 18px rgba(250, 204, 21, 0.6);
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    padding: 8px 18px;
+    border-radius: 999px;
+    transition: 0.2s;
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+
+/* 🔘 ICONS */
+
+.icon {
+    color: #aaa;
+    transition: 0.2s;
+}
+
+.icon:hover {
+    color: white;
+}
+
+.icon-active {
+    color: #facc15;
+    text-shadow: 0 0 8px rgba(250, 204, 21, 0.6);
+}
+
+
+/* 📊 NAVBAR */
+
+.navbar {
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+
+/* 📱 BOTTOM NAV */
+
+.bottom-nav {
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(16px);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+
+/* 🔥 LOGO */
+
+.logo-text {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #facc15;
+}
+
+
+/* 🧾 SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 10px;
+}

@@ -1,0 +1,10 @@
+project_id = "akgukyjsujmtvfjkwfzy"
+
+[functions.fetch-news]
+verify_jwt = false
+
+[functions.fetch-viral-reels]
+verify_jwt = false
+
+[functions.manage-coupons]
+verify_jwt = false
